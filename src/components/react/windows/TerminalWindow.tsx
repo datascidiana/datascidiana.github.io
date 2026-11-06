@@ -96,16 +96,17 @@ const commands: Record<string, string> = {
   📧 Email     datascidiana@gmail.com
   🐙 GitHub    github.com/datascidiana
   💼 LinkedIn  linkedin.com/in/datascidiana
-  📝 Medium    medium.com/@datascidiana`,
+  📝 Substack  substack.com/@datascidiana`,
 
   blog: `
-  📝 Recent Articles on Medium
+  📝 Recent Articles on Substack
   ════════════════════════════════════════════
+  → Your Agent Is Only as Good as Its Harness
   → How I Build Effective Agentic Systems
   → How I Built My First RAG Pipeline
   → How to Reduce Class Imbalance Bias in AI
 
-  Read more: medium.com/@datascidiana`,
+  Read more: substack.com/@datascidiana`,
 
   books: `
   📚 Currently Reading

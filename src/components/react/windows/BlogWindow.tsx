@@ -1,21 +1,27 @@
 const articles = [
   {
+    title: 'Your Agent Is Only as Good as Its Harness',
+    date: '2026',
+    topic: 'Agentic AI',
+    url: 'https://datascidiana.substack.com/p/your-agent-is-only-as-good-as-its',
+  },
+  {
     title: 'How I Build Effective Agentic Systems',
     date: '2025',
     topic: 'Agentic AI',
-    url: 'https://medium.com/data-science-collective/how-i-build-effective-agentic-systems-412aed611917?sk=da32365290874d27b942eef0f56f2064',
+    url: 'https://datascidiana.substack.com/p/how-i-build-effective-agentic-systems-412aed611917',
   },
   {
     title: 'How I Built My First RAG Pipeline',
     date: '2024',
     topic: 'RAG',
-    url: 'https://medium.com/data-science/how-i-built-my-first-rag-pipeline-6e178326e3c8?sk=52047168e39299dbd026bb036b32861e',
+    url: 'https://datascidiana.substack.com/p/how-i-built-my-first-rag-pipeline-6e178326e3c8',
   },
   {
     title: 'How to Reduce Class Imbalance Bias in AI — Explained with a Riddle',
     date: '2024',
     topic: 'Machine Learning',
-    url: 'https://medium.com/data-science/how-to-reduce-class-imbalance-bias-in-ai-explained-with-a-riddle-d85690e0ee48?sk=ad5c91543f07ed3892a0ca9535aaa300',
+    url: 'https://datascidiana.substack.com/p/how-to-reduce-class-imbalance-bias-in-ai-explained-with-a-riddle-d85690e0ee48',
   },
 ];
 
@@ -43,18 +49,18 @@ export default function BlogWindow() {
       >
         <span style={{ color: 'var(--text-tertiary)', fontSize: 12 }}>🔒</span>
         <a
-          href="https://medium.com/@datascidiana"
+          href="https://substack.com/@datascidiana"
           target="_blank"
           rel="noopener noreferrer"
           style={{ flex: 1, fontSize: 13, color: 'var(--text-secondary)', textAlign: 'center', textDecoration: 'none' }}
         >
-          medium.com/@datascidiana
+          substack.com/@datascidiana
         </a>
       </div>
 
       <h2 style={{ fontSize: 22, fontWeight: 700, marginBottom: 4 }}>Blog</h2>
       <p style={{ fontSize: 13, color: 'var(--text-secondary)', marginBottom: 20 }}>
-        Writing about AI, ML, and data science on Medium
+        Writing about AI, ML, and data science on Substack
       </p>
 
       <div style={{ display: 'flex', flexDirection: 'column', gap: 1 }}>
@@ -111,7 +117,7 @@ export default function BlogWindow() {
         }}
       >
         <a
-          href="https://medium.com/@datascidiana"
+          href="https://substack.com/@datascidiana"
           target="_blank"
           rel="noopener noreferrer"
           style={{
@@ -128,7 +134,7 @@ export default function BlogWindow() {
           onMouseEnter={(e) => { e.currentTarget.style.filter = 'brightness(1.1)'; }}
           onMouseLeave={(e) => { e.currentTarget.style.filter = 'none'; }}
         >
-          View all articles on Medium
+          View all articles on Substack
         </a>
       </div>
     </div>

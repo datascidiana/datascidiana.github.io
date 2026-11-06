@@ -11,7 +11,7 @@ const EMAIL = 'datascidiana@gmail.com';
 const links = [
   { label: 'GitHub', icon: <GitHubIcon />, url: 'https://github.com/datascidiana', display: '@datascidiana' },
   { label: 'LinkedIn', icon: '💼', url: 'https://www.linkedin.com/in/datascidiana/', display: 'Diana Morales' },
-  { label: 'Medium', icon: '📝', url: 'https://medium.com/@datascidiana', display: '@datascidiana' },
+  { label: 'Substack', icon: '📝', url: 'https://substack.com/@datascidiana', display: '@datascidiana' },
 ];
 
 export default function ContactWindow() {
